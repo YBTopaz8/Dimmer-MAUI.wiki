@@ -1,7 +1,7 @@
 To Add New Songs/Folders
 
 ## On Windows:
-After Downloading the Windows Version Here
+After [Downloading the Windows Version Here](https://github.com/YBTopaz8/Dimmer-MAUI/releases/tag/v1.0)
 
 a. Install and Open App.
 
