@@ -34,7 +34,8 @@ Plus, imagine being able to play any song from your personal library, regardless
 
 - Dimmer is up and running on Mac OS on device I could test, but I just couldn't move forward. [More here](https://discussions.apple.com/thread/4072343?answerId=19930360022&sortBy=rank#19930360022) 
 
-## BUT ! If anyone has the time, Patience, A Mac and wants to contribute on a Mac Port; 
+## BUT ! 
+If anyone has the time, Patience, A Mac and wants to contribute on a Mac Port; 
 I'd be more than happy to guide. The way I structured the project, Anyone should easily piece together (perhaps !), so I'd just be about setting up AV Player library and handling all playback states (all defined too). 
 
 
