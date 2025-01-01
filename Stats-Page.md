@@ -1,10 +1,11 @@
 # Here is one of the interesting Parts. Keep an eye out for some... hidden stats/graphs (They'll be available on Android release).
 
-# Play Around here. I'll let you explore 😄
+# Play Around here. I'll let you explore 👀
 
-- FYI a Dimm = Listened to completion.
+## FYI a Dimm = Listened to completion.
 
-Much more planned for filtering.
+## Much more planned for Here! I - Consider this a Proof Of concept ;)
+
 # General App Stats for Now 
 ![image](https://github.com/user-attachments/assets/60ea8dbc-1c95-4731-8420-ef3bdf58b570)
 
