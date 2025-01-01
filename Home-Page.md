@@ -1,6 +1,5 @@
 Welcome to the Dimmer's Wiki!
 
-
 # Dimmer: Your Music🎶, Your Stats📊, Your Way🪟🤖⌚.
 
 In a world saturated with streaming services like Spotify and Apple Music, and powerful offline players like AIMP and VLC, Dimmer carves its own unique path. 
@@ -15,7 +14,7 @@ How you listen to music is personal, and sometimes, you want more than just play
 *   **Truly Multi-Platform:** Enjoy your music and your data seamlessly across your Windows PC, Android phones and tablets, and even your smartwatches*. Dimmer is designed to be where you are.
 *   **Building a Social Experience (Coming Soon!):** I hope to cook up something special on the social front. Stay tuned for exciting updates that will let you connect with music lovers in new ways. 🫂
 
-*   **Your Data, Your Control:**  I believe in minimal data collection. Dimmer focuses on providing you with tools and insights, and as such, you use Dimmer 100% Offline (That's literally its aim eitherway!). Classic backup and restore features ensure your data is always safe. This is optional as well!
+*   **Your Data, Your Control:**  I believe in minimal data collection. Dimmer focuses on providing you with tools and insights, and as such, you use Dimmer 100% Offline (That's literally its aim either way!). Classic backup and restore features ensure your data is always safe. This is optional as well!
 I added this ONLY because It makes sense for me, perhaps it would be anyone else!
 
 *   **Seamless Sync and More:**  Future-proof your listening with upcoming support for synced lyrics, metadata, cover art, and other tag information. 
@@ -40,6 +39,8 @@ I'd be more than happy to guide. The way I structured the project, Anyone should
 
 
 **Ready to get started?** Explore the wiki pages below to learn how to use Dimmer's features:
+
+![image](https://github.com/user-attachments/assets/c49ae229-35f2-4261-9b66-382c9812e70d)
 
 **Contribute!**
 
