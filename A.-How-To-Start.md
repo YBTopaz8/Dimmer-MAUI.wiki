@@ -1,6 +1,8 @@
+Dimmer Current supports Windows PC (Windows 10+), Android Phones/Tablets 📱, SmartWatch ⌚ ...And Android TVs 📺
+
 To Add New Songs/Folders
 
-## On Windows:
+## Windows:
 After [Downloading the Windows Version Here](https://github.com/YBTopaz8/Dimmer-MAUI/releases/tag/v1.0)
 
 a. Install and Open App.
