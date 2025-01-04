@@ -6,7 +6,9 @@ In a world saturated with streaming services like Spotify and Apple Music, and p
 
 How you listen to music is personal, and sometimes, you want more than just playback. You want insight into your listening habits, across all your devices.
 
-- Dimmer is a **hybrid music player** designed for those who cherish their local music libraries but crave the data and insights often associated with online platforms. Imagine the rich statistics and visualizations you love from services like Last.fm, but directly integrated into your music player – and completely free.
+- Dimmer is a **hybrid music player** designed for those who cherish their local music libraries but crave the data and insights often associated with online platforms. 
+
+Imagine the rich statistics and visualizations you love from services like Last.fm, but directly integrated into your music player – and completely free.
 
 **What Makes Dimmer Different?**
 
@@ -45,6 +47,6 @@ I'd be more than happy to guide. The way I structured the project, Anyone should
 
 **Contribute!**
 
-We welcome [feedback, bug reports, and feature requests](https://github.com/YBTopaz8/Dimmer-MAUI/issues/new)! 
+welcome [feedback, bug reports, and feature requests](https://github.com/YBTopaz8/Dimmer-MAUI/issues/new)! 
 
 **License:** [MIT](https://github.com/YBTopaz8/Dimmer-MAUI?tab=MIT-1-ov-file)
