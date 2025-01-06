@@ -3,7 +3,9 @@ Dimmer Current supports Windows PC (Windows 10+), Android Phones/Tablets 📱, S
 To Add New Songs/Folders
 
 ## Windows:
-After [Downloading the Windows Version Here](https://github.com/YBTopaz8/Dimmer-MAUI/releases/tag/v1.0)
+After [Downloading the Windows Version Here](https://github.com/YBTopaz8/Dimmer-MAUI/releases)
+![image](https://github.com/user-attachments/assets/d8cd7f64-dc7a-4136-bcf7-399f6a78938d)
+
 
 a. Install and Open App.
 
