@@ -88,14 +88,12 @@ Use comparison operators for numbers (like Year, Rating) and durations.
 
 Use simple, natural language for dates.
 
-| Date Query | What It Finds |
+
+| Date Query | What It Finds | 
 | :--- | :--- |
 | `added:today` | Songs added to the library today. |
-| `played:yesterday`| Songs you listened to yesterday. |
 | `added:"last month"`| Songs added during the previous calendar month. |
-| `played:"this week"`| Songs played since the last Sunday. |
 | `added:2023-12-25`| Songs added on Christmas Day 2023. |
-| `played:>"2 weeks ago"`| Songs played in the last 14 days. |
 
 ---
 
